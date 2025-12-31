@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO 全球搜尋模擬器 | 使用手冊</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #333;
+            --accent-color: #1a73e8;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+            color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .version-badge {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        section {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .feature-item {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+        .step-list {
+            list-style: none;
+            padding: 0;
+        }
+        .step-list li {
+            margin-bottom: 15px;
+            padding-left: 35px;
+            position: relative;
+        }
+        .step-list li::before {
+            content: attr(data-step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: var(--primary-color);
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 25px;
+            font-size: 14px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+        }
+        .theme-demo {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .dot {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 1px solid #ddd;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.9em;
+            color: #888;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🚀 SEO 全球搜尋模擬器</h1>
+        <p><span class="version-badge">v1.1.0-TW 繁體中文版</span></p>
+        <p>精準模擬 Google 全球定位，在地化關鍵字分析利器</p>
+    </header>
+
+    <section>
+        <h2>🌟 核心優化功能</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <strong>🇹🇼 台灣數據全優化</strong><br>
+                完整支援 22 縣市與所有行政區數據，預設選取台灣。
+            </div>
+            <div class="feature-item">
+                <strong>⚡ 智慧權重排序</strong><br>
+                搜尋 Washington 或 New York 自動置頂市中心 [City]。
+            </div>
+            <div class="feature-item">
+                <strong>🎨 隱藏式調色盤</strong><br>
+                右上角懸浮切換深色、淺色、森林綠模式。
+            </div>
+            <div class="feature-item">
+                <strong>🔍 地理層級標籤</strong><br>
+                自動標註 [City] / [State] / [District] 避免選錯。
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>🛠️ 安裝說明 (開發者模式)</h2>
+        <ul class="step-list">
+            <li data-step="1">下載並解壓縮本插件資料夾。</li>
+            <li data-step="2">開啟 Chrome 瀏覽器，進入 <code>chrome://extensions/</code>。</li>
+            <li data-step="3">將右上角的 <strong>「開發者模式」</strong> 開關切換為開啟。</li>
+            <li data-step="4">點擊 <strong>「載入解壓縮擴充功能」</strong> 並選擇資料夾。</li>
+            <li data-step="5">在工具列將插件點擊 📌 固定，即可開始使用。</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>💡 使用技巧</h2>
+        <p><strong>如何找到精確的地點？</strong></p>
+        <ul>
+            <li><strong>台灣：</strong> 直接輸入「台北」、「台中」或「大安區」，系統會即時翻譯並定位。</li>
+            <li><strong>美國：</strong> 輸入「Washington」時，請優先選擇標註有 <code>[City]</code> 的 <code>District of Columbia</code> 選項。</li>
+            <li><strong>快速輸入：</strong> 點擊欄位會自動全選文字，直接輸入即可覆蓋舊資料。</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>🎨 主題切換</h2>
+        <p>滑鼠移動至插件右上角的 <strong>「🎨 小圖示」</strong>，即可展開顏色球：</p>
+        <div class="theme-demo">
+            <div class="dot" style="background: #ffffff;"></div> 淺色
+            <div class="dot" style="background: #121212;"></div> 深色
+            <div class="dot" style="background: #1b5e20;"></div> 森林綠
+        </div>
+    </section>
+
+    <footer>
+        Designed for SEO Professionals | v1.1.0-TW 2025 Release
+    </footer>
+</div>
+
+</body>
+</html>
